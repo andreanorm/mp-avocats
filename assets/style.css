@@ -647,16 +647,16 @@ a.linkedin:hover{opacity:.7}
 /* ---- Cellulaire : logo du pied de page à sa taille normale, aligné à gauche ---- */
 @media(max-width:900px){.foot .wordmark{justify-self:start}}
 
-/* ---- Cellulaire : cases collées, séparées par la ligne verticale du fond ---- */
+/* ---- Cellulaire : cases collées ; les côtés sont les lignes verticales du fond, les horizontales ont la même teinte ---- */
 @media(max-width:760px){
-  .cards{gap:0;border:1px solid var(--line)}
-  .cards .card:nth-child(n){border:0}
-  .cards{position:relative}
-  .cards::after{content:"";position:absolute;top:0;bottom:0;left:calc(50% - .5px);width:1px;background:var(--line)}
-  .cards .card:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .cards{gap:0;border:solid #ffffff0b;border-width:1px 0}
+  .cards .card:nth-child(n){border:0;background:none}
+  .cards .card:nth-child(-n+2){border-bottom:1px solid #ffffff0b}
 }
 /* ---- Cellulaire : bas de page sans lignes horizontales, seulement les verticales ---- */
 @media(max-width:760px){
   .contact,footer,.foot>*,.coords-list,.coords-list>div{border-top:0!important;border-bottom:0!important}
   footer{background:none}
 }
+/* ---- Cellulaire : texte du bas décollé de la ligne verticale ---- */
+@media(max-width:760px){.contact .wrap,footer .wrap{padding-left:20px}}
