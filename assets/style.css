@@ -641,3 +641,8 @@ a.linkedin:hover{opacity:.7}
   .practices .btn,.split .btn,:lang(en) .practices .btn,:lang(en) .split .btn{width:264px;min-height:48px;padding:12px 16px;gap:10px;font-size:12px;letter-spacing:.08em}
   .practices .btn::after,.split .btn::after{width:16px}
 }
+
+/* ---- Safari : les deux traits du bouton de menu avaient une largeur nulle ---- */
+.menu-toggle span{width:100%}
+/* ---- Cellulaire : logo du pied de page à sa taille normale, aligné à gauche ---- */
+@media(max-width:900px){.foot .wordmark{justify-self:start}}
