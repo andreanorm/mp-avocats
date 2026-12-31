@@ -660,3 +660,6 @@ a.linkedin:hover{opacity:.7}
 }
 /* ---- Cellulaire : texte du bas décollé de la ligne verticale ---- */
 @media(max-width:760px){.contact .wrap,footer .wrap{padding-left:20px}}
+/* ---- Ordinateur et tablette : « Parlons de votre dossier » décollé de la ligne verticale ---- */
+@media(min-width:901px){.contact--split .contact-lead{padding-left:32px}}
+@media(min-width:761px) and (max-width:900px){.contact--split .wrap{padding-left:24px}}
